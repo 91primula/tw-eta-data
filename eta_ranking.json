@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-02 06:01:51",
+  "CollectDate": "2026-12-02 19:31:51",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -34,7 +34,7 @@
       "CharacterCode": 5,
       "Character": "란지에",
       "UserId": "구톤",
-      "Level": 58
+      "Level": 59
     },
     {
       "ServerCode": 7,
@@ -132,7 +132,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "파문이",
-      "Level": 28
+      "Level": 29
     },
     {
       "ServerCode": 7,
@@ -160,7 +160,7 @@
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "2525",
-      "Level": 21
+      "Level": 22
     },
     {
       "ServerCode": 7,
@@ -241,6 +241,13 @@
     },
     {
       "ServerCode": 7,
+      "CharacterCode": 1,
+      "Character": "보리스",
+      "UserId": "갱진22",
+      "Level": 11
+    },
+    {
+      "ServerCode": 7,
       "CharacterCode": 13,
       "Character": "벤야",
       "UserId": "김로일",
@@ -269,17 +276,10 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 1,
-      "Character": "보리스",
-      "UserId": "갱진22",
-      "Level": 11
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 14,
       "Character": "이솔렛",
       "UserId": "에스파다스",
-      "Level": 7
+      "Level": 8
     },
     {
       "ServerCode": 7,
