@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-03 06:01:50",
+  "CollectDate": "2026-12-06 19:31:51",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -34,7 +34,7 @@
       "CharacterCode": 5,
       "Character": "란지에",
       "UserId": "구톤",
-      "Level": 59
+      "Level": 60
     },
     {
       "ServerCode": 7,
@@ -48,14 +48,14 @@
       "CharacterCode": 3,
       "Character": "시벨린",
       "UserId": "음바배",
-      "Level": 48
+      "Level": 49
     },
     {
       "ServerCode": 7,
       "CharacterCode": 16,
       "Character": "녹턴",
       "UserId": "숀더게스트",
-      "Level": 44
+      "Level": 45
     },
     {
       "ServerCode": 7,
@@ -104,14 +104,14 @@
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "전투코끼리",
-      "Level": 39
+      "Level": 40
     },
     {
       "ServerCode": 7,
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "강다윤",
-      "Level": 37
+      "Level": 38
     },
     {
       "ServerCode": 7,
@@ -139,7 +139,7 @@
       "CharacterCode": 3,
       "Character": "시벨린",
       "UserId": "유교책",
-      "Level": 27
+      "Level": 28
     },
     {
       "ServerCode": 7,
@@ -153,7 +153,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "우군망",
-      "Level": 24
+      "Level": 26
     },
     {
       "ServerCode": 7,
@@ -202,7 +202,7 @@
       "CharacterCode": 14,
       "Character": "이솔렛",
       "UserId": "성가",
-      "Level": 20
+      "Level": 21
     },
     {
       "ServerCode": 7,
@@ -216,7 +216,7 @@
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "다농띠",
-      "Level": 17
+      "Level": 18
     },
     {
       "ServerCode": 7,
