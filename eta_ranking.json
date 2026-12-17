@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-17 19:32:07",
+  "CollectDate": "2026-12-17 23:57:12",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -336,6 +336,20 @@
       "Character": "예프넨",
       "UserId": "갱톨이",
       "Level": 3
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 11,
+      "Character": "아나이스",
+      "UserId": "피키",
+      "Level": 4
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 1,
+      "Character": "보리스",
+      "UserId": "흑곰",
+      "Level": 12
     }
   ],
   "NotFound": [
@@ -343,6 +357,7 @@
     "바다거북",
     "눅스",
     "렉시오중독녀",
-    "다나루"
+    "다나루",
+    "천냥"
   ]
 }
