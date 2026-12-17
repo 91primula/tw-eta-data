@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-17 19:15:24",
+  "CollectDate": "2026-12-17 19:32:07",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -171,6 +171,13 @@
     },
     {
       "ServerCode": 7,
+      "CharacterCode": 8,
+      "Character": "티치엘",
+      "UserId": "춘식이백법",
+      "Level": 21
+    },
+    {
+      "ServerCode": 7,
       "CharacterCode": 16,
       "Character": "녹턴",
       "UserId": "쪼기",
@@ -182,13 +189,6 @@
       "Character": "녹턴",
       "UserId": "상이",
       "Level": 20
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 8,
-      "Character": "티치엘",
-      "UserId": "춘식이백법",
-      "Level": 21
     },
     {
       "ServerCode": 7,
@@ -206,13 +206,6 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 12,
-      "Character": "클로에",
-      "UserId": "새드데이",
-      "Level": 18
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "다농띠",
@@ -220,17 +213,17 @@
     },
     {
       "ServerCode": 7,
+      "CharacterCode": 12,
+      "Character": "클로에",
+      "UserId": "새드데이",
+      "Level": 18
+    },
+    {
+      "ServerCode": 7,
       "CharacterCode": 18,
       "Character": "예프넨",
       "UserId": "핏빛체리",
       "Level": 15
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 17,
-      "Character": "리체",
-      "UserId": "주연바라기",
-      "Level": 11
     },
     {
       "ServerCode": 7,
@@ -248,13 +241,6 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 13,
-      "Character": "벤야",
-      "UserId": "김로일",
-      "Level": 10
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 18,
       "Character": "예프넨",
       "UserId": "윤삐약",
@@ -262,10 +248,10 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 8,
-      "Character": "티치엘",
-      "UserId": "나는티첼공장장",
-      "Level": 10
+      "CharacterCode": 17,
+      "Character": "리체",
+      "UserId": "주연바라기",
+      "Level": 11
     },
     {
       "ServerCode": 7,
@@ -273,6 +259,20 @@
       "Character": "아나이스",
       "UserId": "권쫑",
       "Level": 11
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 13,
+      "Character": "벤야",
+      "UserId": "김로일",
+      "Level": 10
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 8,
+      "Character": "티치엘",
+      "UserId": "나는티첼공장장",
+      "Level": 10
     },
     {
       "ServerCode": 7,
@@ -286,6 +286,13 @@
       "CharacterCode": 16,
       "Character": "녹턴",
       "UserId": "마메히나타",
+      "Level": 4
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 1,
+      "Character": "보리스",
+      "UserId": "렉시오중독남",
       "Level": 4
     },
     {
@@ -325,10 +332,10 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 1,
-      "Character": "보리스",
-      "UserId": "렉시오중독남",
-      "Level": 4
+      "CharacterCode": 18,
+      "Character": "예프넨",
+      "UserId": "갱톨이",
+      "Level": 3
     }
   ],
   "NotFound": [
