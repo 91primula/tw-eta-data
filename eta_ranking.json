@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-19 12:39:56",
+  "CollectDate": "2026-12-19 19:32:16",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -334,6 +334,13 @@
       "ServerCode": 7,
       "CharacterCode": 14,
       "Character": "이솔렛",
+      "UserId": "찬냥",
+      "Level": 3
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 14,
+      "Character": "이솔렛",
       "UserId": "라러",
       "Level": 2
     },
@@ -350,13 +357,6 @@
       "Character": "이솔렛",
       "UserId": "다국",
       "Level": 1
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 14,
-      "Character": "이솔렛",
-      "UserId": "찬냥",
-      "Level": 3
     }
   ],
   "NotFound": [
