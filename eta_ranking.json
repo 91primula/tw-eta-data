@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-19 10:02:14",
+  "CollectDate": "2026-12-19 12:39:56",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -45,17 +45,17 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 3,
-      "Character": "시벨린",
-      "UserId": "음바배",
-      "Level": 50
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 16,
       "Character": "녹턴",
       "UserId": "숀더게스트",
       "Level": 51
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 3,
+      "Character": "시벨린",
+      "UserId": "음바배",
+      "Level": 50
     },
     {
       "ServerCode": 7,
@@ -350,6 +350,13 @@
       "Character": "이솔렛",
       "UserId": "다국",
       "Level": 1
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 14,
+      "Character": "이솔렛",
+      "UserId": "찬냥",
+      "Level": 3
     }
   ],
   "NotFound": [
@@ -357,7 +364,6 @@
     "바다거북",
     "눅스",
     "렉시오중독녀",
-    "다나루",
-    "천냥"
+    "다나루"
   ]
 }
