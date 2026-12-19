@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-18 23:57:13",
+  "CollectDate": "2026-12-19 10:02:14",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -55,7 +55,7 @@
       "CharacterCode": 16,
       "Character": "녹턴",
       "UserId": "숀더게스트",
-      "Level": 48
+      "Level": 51
     },
     {
       "ServerCode": 7,
@@ -236,6 +236,13 @@
       "ServerCode": 7,
       "CharacterCode": 1,
       "Character": "보리스",
+      "UserId": "흑곰",
+      "Level": 13
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 1,
+      "Character": "보리스",
       "UserId": "갱진22",
       "Level": 12
     },
@@ -245,13 +252,6 @@
       "Character": "예프넨",
       "UserId": "윤삐약",
       "Level": 12
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 1,
-      "Character": "보리스",
-      "UserId": "흑곰",
-      "Level": 13
     },
     {
       "ServerCode": 7,
@@ -290,13 +290,6 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 16,
-      "Character": "녹턴",
-      "UserId": "마메히나타",
-      "Level": 4
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "렉시오중독남",
@@ -308,6 +301,13 @@
       "Character": "아나이스",
       "UserId": "피키",
       "Level": 5
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 16,
+      "Character": "녹턴",
+      "UserId": "마메히나타",
+      "Level": 4
     },
     {
       "ServerCode": 7,
