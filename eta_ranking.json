@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-19 23:57:12",
+  "CollectDate": "2026-12-20 10:02:13",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -118,7 +118,7 @@
       "CharacterCode": 10,
       "Character": "나야트레이",
       "UserId": "행운♣",
-      "Level": 32
+      "Level": 37
     },
     {
       "ServerCode": 7,
@@ -160,7 +160,7 @@
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "2525",
-      "Level": 23
+      "Level": 24
     },
     {
       "ServerCode": 7,
@@ -209,14 +209,14 @@
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "다농띠",
-      "Level": 19
+      "Level": 20
     },
     {
       "ServerCode": 7,
       "CharacterCode": 12,
       "Character": "클로에",
       "UserId": "새드데이",
-      "Level": 18
+      "Level": 19
     },
     {
       "ServerCode": 7,
@@ -230,7 +230,7 @@
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "왜숙모",
-      "Level": 13
+      "Level": 18
     },
     {
       "ServerCode": 7,
@@ -293,14 +293,14 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "렉시오중독남",
-      "Level": 5
+      "Level": 6
     },
     {
       "ServerCode": 7,
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "피키",
-      "Level": 5
+      "Level": 6
     },
     {
       "ServerCode": 7,
