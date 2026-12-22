@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-21 23:57:13",
+  "CollectDate": "2026-12-22 10:02:13",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -41,7 +41,7 @@
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "홀란또",
-      "Level": 53
+      "Level": 54
     },
     {
       "ServerCode": 7,
@@ -146,7 +146,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "우군망",
-      "Level": 28
+      "Level": 30
     },
     {
       "ServerCode": 7,
@@ -167,13 +167,20 @@
       "CharacterCode": 14,
       "Character": "이솔렛",
       "UserId": "성가",
-      "Level": 21
+      "Level": 22
     },
     {
       "ServerCode": 7,
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "춘식이백법",
+      "Level": 21
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 8,
+      "Character": "티치엘",
+      "UserId": "다농띠",
       "Level": 21
     },
     {
@@ -206,9 +213,9 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 8,
-      "Character": "티치엘",
-      "UserId": "다농띠",
+      "CharacterCode": 11,
+      "Character": "아나이스",
+      "UserId": "왜숙모",
       "Level": 21
     },
     {
@@ -217,13 +224,6 @@
       "Character": "클로에",
       "UserId": "새드데이",
       "Level": 19
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 11,
-      "Character": "아나이스",
-      "UserId": "왜숙모",
-      "Level": 20
     },
     {
       "ServerCode": 7,
@@ -244,7 +244,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "갱진22",
-      "Level": 12
+      "Level": 13
     },
     {
       "ServerCode": 7,
@@ -255,17 +255,17 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 17,
-      "Character": "리체",
-      "UserId": "주연바라기",
-      "Level": 11
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "권쫑",
       "Level": 12
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 17,
+      "Character": "리체",
+      "UserId": "주연바라기",
+      "Level": 11
     },
     {
       "ServerCode": 7,
@@ -300,7 +300,7 @@
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "피키",
-      "Level": 6
+      "Level": 7
     },
     {
       "ServerCode": 7,
@@ -335,7 +335,7 @@
       "CharacterCode": 14,
       "Character": "이솔렛",
       "UserId": "찬냥",
-      "Level": 3
+      "Level": 4
     },
     {
       "ServerCode": 7,
