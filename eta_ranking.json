@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-23 23:57:12",
+  "CollectDate": "2026-12-24 10:02:12",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -139,7 +139,7 @@
       "CharacterCode": 3,
       "Character": "시벨린",
       "UserId": "유교책",
-      "Level": 30
+      "Level": 31
     },
     {
       "ServerCode": 7,
@@ -300,7 +300,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "렉시오중독남",
-      "Level": 6
+      "Level": 7
     },
     {
       "ServerCode": 7,
