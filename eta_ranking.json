@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-25 23:57:16",
+  "CollectDate": "2026-12-26 10:02:13",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -173,21 +173,14 @@
       "ServerCode": 7,
       "CharacterCode": 8,
       "Character": "티치엘",
-      "UserId": "춘식이백법",
-      "Level": 21
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 8,
-      "Character": "티치엘",
       "UserId": "다농띠",
       "Level": 22
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 11,
-      "Character": "아나이스",
-      "UserId": "왜숙모",
+      "CharacterCode": 8,
+      "Character": "티치엘",
+      "UserId": "춘식이백법",
       "Level": 21
     },
     {
@@ -244,7 +237,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "갱진22",
-      "Level": 13
+      "Level": 14
     },
     {
       "ServerCode": 7,
@@ -349,7 +342,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "별을품은마검",
-      "Level": 1
+      "Level": 4
     },
     {
       "ServerCode": 7,
@@ -360,6 +353,7 @@
     }
   ],
   "NotFound": [
+    "왜숙모",
     "ㅆㅣㅂㅏ",
     "바다거북",
     "눅스",
