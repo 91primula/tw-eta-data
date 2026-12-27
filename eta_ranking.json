@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-27 08:57:37",
+  "CollectDate": "2026-12-27 10:02:14",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -311,6 +311,13 @@
     },
     {
       "ServerCode": 7,
+      "CharacterCode": 1,
+      "Character": "보리스",
+      "UserId": "별을품은마검",
+      "Level": 4
+    },
+    {
+      "ServerCode": 7,
       "CharacterCode": 6,
       "Character": "이자크",
       "UserId": "용캉",
@@ -336,13 +343,6 @@
       "Character": "이솔렛",
       "UserId": "라러",
       "Level": 2
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 1,
-      "Character": "보리스",
-      "UserId": "별을품은마검",
-      "Level": 4
     },
     {
       "ServerCode": 7,
