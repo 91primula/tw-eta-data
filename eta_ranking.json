@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-28 23:57:13",
+  "CollectDate": "2026-12-29 10:02:18",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -55,7 +55,7 @@
       "CharacterCode": 3,
       "Character": "시벨린",
       "UserId": "음바배",
-      "Level": 50
+      "Level": 51
     },
     {
       "ServerCode": 7,
@@ -216,7 +216,7 @@
       "CharacterCode": 12,
       "Character": "클로에",
       "UserId": "새드데이",
-      "Level": 19
+      "Level": 20
     },
     {
       "ServerCode": 7,
@@ -230,7 +230,7 @@
       "CharacterCode": 1,
       "Character": "보리스",
       "UserId": "흑곰",
-      "Level": 14
+      "Level": 15
     },
     {
       "ServerCode": 7,
@@ -286,7 +286,7 @@
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "피키",
-      "Level": 8
+      "Level": 9
     },
     {
       "ServerCode": 7,
@@ -297,17 +297,17 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 16,
-      "Character": "녹턴",
-      "UserId": "마메히나타",
-      "Level": 4
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 14,
       "Character": "이솔렛",
       "UserId": "찬냥",
       "Level": 5
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 16,
+      "Character": "녹턴",
+      "UserId": "마메히나타",
+      "Level": 4
     },
     {
       "ServerCode": 7,
@@ -346,17 +346,17 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 14,
-      "Character": "이솔렛",
-      "UserId": "다국",
-      "Level": 1
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "다나루",
       "Level": 2
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 14,
+      "Character": "이솔렛",
+      "UserId": "다국",
+      "Level": 1
     }
   ],
   "NotFound": [
