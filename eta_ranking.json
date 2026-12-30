@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-29 23:57:12",
+  "CollectDate": "2026-12-30 10:02:17",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -276,17 +276,17 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 14,
-      "Character": "이솔렛",
-      "UserId": "에스파다스",
-      "Level": 8
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "피키",
       "Level": 9
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 14,
+      "Character": "이솔렛",
+      "UserId": "에스파다스",
+      "Level": 8
     },
     {
       "ServerCode": 7,
