@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2026-12-31 23:57:12",
+  "CollectDate": "2027-01-01 10:02:15",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -167,7 +167,7 @@
       "CharacterCode": 14,
       "Character": "이솔렛",
       "UserId": "성가",
-      "Level": 22
+      "Level": 23
     },
     {
       "ServerCode": 7,
@@ -181,7 +181,7 @@
       "CharacterCode": 8,
       "Character": "티치엘",
       "UserId": "춘식이백법",
-      "Level": 21
+      "Level": 22
     },
     {
       "ServerCode": 7,
@@ -216,7 +216,7 @@
       "CharacterCode": 12,
       "Character": "클로에",
       "UserId": "새드데이",
-      "Level": 20
+      "Level": 21
     },
     {
       "ServerCode": 7,
@@ -349,7 +349,7 @@
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "다나루",
-      "Level": 2
+      "Level": 3
     },
     {
       "ServerCode": 7,
