@@ -1,5 +1,5 @@
 {
-  "CollectDate": "2027-01-01 23:57:12",
+  "CollectDate": "2027-01-02 10:02:17",
   "Rankings": [
     {
       "ServerCode": 7,
@@ -185,6 +185,13 @@
     },
     {
       "ServerCode": 7,
+      "CharacterCode": 12,
+      "Character": "클로에",
+      "UserId": "새드데이",
+      "Level": 21
+    },
+    {
+      "ServerCode": 7,
       "CharacterCode": 16,
       "Character": "녹턴",
       "UserId": "쪼기",
@@ -210,13 +217,6 @@
       "Character": "리체",
       "UserId": "요빼희",
       "Level": 20
-    },
-    {
-      "ServerCode": 7,
-      "CharacterCode": 12,
-      "Character": "클로에",
-      "UserId": "새드데이",
-      "Level": 21
     },
     {
       "ServerCode": 7,
@@ -339,17 +339,17 @@
     },
     {
       "ServerCode": 7,
-      "CharacterCode": 14,
-      "Character": "이솔렛",
-      "UserId": "라러",
-      "Level": 2
-    },
-    {
-      "ServerCode": 7,
       "CharacterCode": 11,
       "Character": "아나이스",
       "UserId": "다나루",
       "Level": 3
+    },
+    {
+      "ServerCode": 7,
+      "CharacterCode": 14,
+      "Character": "이솔렛",
+      "UserId": "라러",
+      "Level": 2
     },
     {
       "ServerCode": 7,
